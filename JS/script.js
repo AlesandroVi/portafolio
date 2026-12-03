@@ -287,3 +287,18 @@ if (botonTema) {
         });
     });
 }
+
+// ==========================
+// MODO SIN CONEXIÓN (service worker)
+// ==========================
+
+// Registra sw.js, que guarda el portfolio en la caché para que se pueda ver sin internet.
+// Solo funciona servido por http/https (GitHub Pages o un servidor local), no abriendo el
+// archivo con doble clic. La ruta es relativa a la página, así anda también en /portafolio/.
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("sw.js").catch((error) => {
+            console.warn("No se pudo activar el modo sin conexión:", error);
+        });
+    });
+}

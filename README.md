@@ -17,6 +17,7 @@ Portfolio personal donde presento mis proyectos y las tecnologías con las que t
 - Animaciones sobrias: entrada del inicio, proyectos que entran de costado al scrollear y cambio de tema en círculo.
 - Navegable con teclado y respeta la preferencia de reducir animaciones.
 - Imagen de vista previa para cuando se comparte el enlace (WhatsApp, LinkedIn).
+- Instalable como app (PWA) y funciona sin conexión: un service worker guarda en la caché la página, los estilos, las imágenes, el CV y las tipografías e íconos.
 - Sin frameworks ni proceso de compilación: HTML, CSS y JavaScript puros.
 
 ## Tecnologías
@@ -31,6 +32,7 @@ Portfolio personal donde presento mis proyectos y las tecnologías con las que t
 ```
 ├── index.html      # Página principal
 ├── manifest.json   # Datos para instalarlo como app (PWA): nombre, colores e íconos
+├── sw.js           # Service worker: guarda el sitio en la caché para verlo sin conexión
 ├── style.css       # Estilos
 ├── JS/script.js    # Menú, visor de capturas, modo claro/oscuro, animaciones y año del pie
 └── img/            # Foto de perfil, capturas, favicon e íconos de la app (192 y 512 px)
