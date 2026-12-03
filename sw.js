@@ -17,7 +17,7 @@
 // RECURSOS de abajo y cambiá VERSION. Así se arma una caché nueva y se borra la vieja.
 // (Si solo cambiás el contenido de un archivo, no hace falta: se actualiza solo.)
 
-const VERSION = "2026-12-03a";
+const VERSION = "2026-12-03b";
 const CACHE = `portfolio-${VERSION}`;
 
 // Archivos propios, con la misma ruta (y el mismo ?v=) con que los pide index.html
@@ -29,9 +29,8 @@ const RECURSOS = [
     "manifest.json",
     "cv/CV-Miguel-Alesandro-Villalba.pdf?v=2026-11",
     "img/favicon.svg",
-    "img/icono-192.png",
-    "img/icono-512.png",
-    "img/icono-maskable-512.png",
+    "img/icons/icon-192.png",
+    "img/icons/icon-512.png",
     "img/perfil.jpg",
     "img/marca-icono.svg",
     "img/marca-icono-sobre-oscuro.svg",

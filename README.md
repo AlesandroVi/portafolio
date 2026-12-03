@@ -35,7 +35,7 @@ Portfolio personal donde presento mis proyectos y las tecnologías con las que t
 ├── sw.js           # Service worker: guarda el sitio en la caché para verlo sin conexión
 ├── style.css       # Estilos
 ├── JS/script.js    # Menú, visor de capturas, modo claro/oscuro, animaciones y año del pie
-└── img/            # Foto de perfil, capturas, favicon e íconos de la app (192 y 512 px)
+└── img/            # Foto de perfil, capturas y favicon; en img/icons/ los íconos de la app (192 y 512 px)
 ```
 
 ## Verlo localmente
