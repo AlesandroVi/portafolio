@@ -30,9 +30,10 @@ Portfolio personal donde presento mis proyectos y las tecnologías con las que t
 
 ```
 ├── index.html      # Página principal
+├── manifest.json   # Datos para instalarlo como app (PWA): nombre, colores e íconos
 ├── style.css       # Estilos
 ├── JS/script.js    # Menú, visor de capturas, modo claro/oscuro, animaciones y año del pie
-└── img/            # Foto de perfil, capturas de proyectos y favicon
+└── img/            # Foto de perfil, capturas, favicon e íconos de la app (192 y 512 px)
 ```
 
 ## Verlo localmente
