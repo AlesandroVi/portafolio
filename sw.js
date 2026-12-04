@@ -76,7 +76,10 @@ self.addEventListener("activate", (event) => {
         caches.keys().then((nombresCache) => {
             return Promise.all(
                 nombresCache.map((nombre) => {
-                    if (nombre !== CACHE_NAME) {
+                    if (
+                        nombre.startsWith("mi-portfolio-") &&
+                        nombre !== CACHE_NAME
+                    ) {
                         return caches.delete(nombre);
                     }
                 })
