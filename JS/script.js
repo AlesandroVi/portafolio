@@ -292,13 +292,24 @@ if (botonTema) {
 // MODO SIN CONEXIÓN (service worker)
 // ==========================
 
-// Registra sw.js, que guarda el portfolio en la caché para que se pueda ver sin internet.
-// Solo funciona servido por http/https (GitHub Pages o un servidor local), no abriendo el
-// archivo con doble clic. La ruta es relativa a la página, así anda también en /portafolio/.
+// Verificamos si el navegador admite Service Workers
 if ("serviceWorker" in navigator) {
+
+    // Esperamos a que la página termine de cargar
     window.addEventListener("load", () => {
-        navigator.serviceWorker.register("sw.js").catch((error) => {
-            console.warn("No se pudo activar el modo sin conexión:", error);
-        });
+
+        // Registramos el Service Worker
+        navigator.serviceWorker.register("./sw.js")
+
+            // Si se registra correctamente
+            .then((registro) => {
+                console.log("Service Worker registrado correctamente");
+                console.log(registro);
+            })
+
+            // Si ocurre algún error
+            .catch((error) => {
+                console.error("Error al registrar el Service Worker:", error);
+            });
     });
 }
